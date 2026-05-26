@@ -1,50 +1,19 @@
-# Welcome to your Expo app 👋
+# rn-money-tracking-app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a6a873b-c637-4f8c-8c7e-cd4c78b73a55" width="250"/>
+  <img src="https://github.com/user-attachments/assets/ed8d2702-34c6-4bf8-b798-bee13282aaa6" width="250"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/55ee4bff-df44-4978-80de-c9425f7b7f4f"  width="250"/>
+  <img src="https://github.com/user-attachments/assets/ab4a00f0-5b81-4ba3-abe1-94d19b1aa5eb" width="250"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/642ebea0-c840-47f3-b390-1c13fa1fbd4f" width="250"/>
+  <img src="https://github.com/user-attachments/assets/db0dc172-06f2-4490-ba99-a43ed4e08319" width="250"/>
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/92d78dcb-73f3-477e-bf69-4c7577ef0690" width="250"/>
+  <img src="https://github.com/user-attachments/assets/681813cc-63c4-429e-92e8-ca9da78dc938" width="250"/>
+</p>
 
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
